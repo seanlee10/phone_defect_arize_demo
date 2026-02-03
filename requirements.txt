@@ -1,0 +1,6 @@
+arize
+pandas
+numpy
+pyarrow
+scikit-learn
+scipy
